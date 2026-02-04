@@ -1,0 +1,39 @@
+enum Operation
+{Addition, Multiplication, Echange};
+
+void echanger(ref int x, ref int y){
+  int tmp = x;
+  x = y;
+  y = tmp;
+  return;
+}
+
+void appliquerOperation(Operation op, ref int x, ref int y){
+  if ((op=Addition)){
+    x = (x+y);
+  } else {
+    if ((op=Multiplication)){
+      x = (x*y);
+    } else {
+      echanger(ref x, ref y);
+    }
+  }
+  return;
+}
+
+main
+{
+  int a = 10;
+  int b = 5;
+  print(a);
+  print(b);
+  appliquerOperation(Addition, ref a, ref b);
+  print(a);
+  print(b);
+  appliquerOperation(Echange, ref a, ref b);
+  print(a);
+  print(b);
+  appliquerOperation(Multiplication, ref a, ref b);
+  print(a);
+  print(b);
+}

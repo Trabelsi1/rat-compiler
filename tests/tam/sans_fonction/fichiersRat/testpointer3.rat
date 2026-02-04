@@ -1,0 +1,7 @@
+main{
+  int* p = null;
+  p = (new int);
+  (*p) = 100;
+  int x = (*p);
+  print x;
+}

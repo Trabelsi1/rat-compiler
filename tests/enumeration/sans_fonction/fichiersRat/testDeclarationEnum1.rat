@@ -1,0 +1,6 @@
+enum Jour {Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche};
+
+main
+{
+  Jour j = Lundi;
+}

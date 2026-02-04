@@ -1,0 +1,9 @@
+void proc2(int x, bool b) {
+  print(x);
+  print(b);
+  return;
+}
+
+main {
+  proc2(10, true);
+}

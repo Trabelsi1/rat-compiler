@@ -1,0 +1,19 @@
+void echangerPointeurs(ref int* p1, ref int* p2){
+  int* tmp = p1;
+  p1 = p2;
+  p2 = tmp;
+  return;
+}
+
+main
+{
+  int a = 10;
+  int b = 20;
+  int* pa = &a;
+  int* pb = &b;
+  print(*pa);
+  print(*pb);
+  echangerPointeurs(ref pa, ref pb);
+  print(*pa);
+  print(*pb);
+}

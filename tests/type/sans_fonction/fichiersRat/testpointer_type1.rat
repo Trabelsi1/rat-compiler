@@ -1,0 +1,5 @@
+main{
+  int* px = (new int);
+  (*px) = 5;
+  print (*px);
+}

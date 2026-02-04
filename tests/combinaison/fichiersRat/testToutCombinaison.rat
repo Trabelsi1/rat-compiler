@@ -1,0 +1,30 @@
+enum Type
+{Entier, Reel};
+
+void incrementer(ref int x){
+  x = (x+1);
+  return;
+}
+
+void traiter(Type t, ref int v){
+  if ((t=Entier)){
+    v = (v*2);
+  } else {
+    v = (v+100);
+  }
+  return;
+}
+
+main
+{
+  Type t = Entier;
+  int valeur = 5;
+  print(valeur);
+  incrementer(ref valeur);
+  print(valeur);
+  traiter(t, ref valeur);
+  print(valeur);
+  t = Reel;
+  traiter(t, ref valeur);
+  print(valeur);
+}

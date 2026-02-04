@@ -1,0 +1,7 @@
+void proc5() {
+  return 42;
+}
+
+main {
+  proc5();
+}

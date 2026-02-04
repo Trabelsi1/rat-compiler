@@ -1,0 +1,6 @@
+enum Jour {Lundi};
+enum Jour {Mardi};
+
+main
+{
+}

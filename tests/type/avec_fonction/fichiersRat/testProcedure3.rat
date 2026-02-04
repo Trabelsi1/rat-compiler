@@ -1,0 +1,6 @@
+void proc4() {
+  print(1);  return;}
+
+main {
+  int x = proc4();
+}

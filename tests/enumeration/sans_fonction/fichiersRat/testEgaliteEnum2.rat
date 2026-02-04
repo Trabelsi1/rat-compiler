@@ -1,0 +1,9 @@
+enum Jour {Lundi, Mardi, Mercredi};
+
+main
+{
+  Jour j1 = Lundi;
+  Jour j2 = Mardi;
+  print (j1 = j2);
+  print (j1 = Lundi);
+}

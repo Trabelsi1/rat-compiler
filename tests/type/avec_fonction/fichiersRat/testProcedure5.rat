@@ -1,0 +1,7 @@
+int func6() {
+  return;
+}
+
+main {
+  int x = func6();
+}

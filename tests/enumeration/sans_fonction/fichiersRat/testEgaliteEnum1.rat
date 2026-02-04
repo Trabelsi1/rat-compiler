@@ -1,0 +1,7 @@
+enum Mois {Janvier, Fevrier, Mars};
+
+main
+{
+  print (Janvier = Fevrier);
+  print (Janvier = Janvier);
+}

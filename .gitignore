@@ -1,0 +1,36 @@
+# OCaml/Dune build artifacts
+_build/
+*.byte
+*.native
+*.cmo
+*.cmi
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.a
+
+# Dune
+.merlin
+*.install
+
+# Generated files
+*.tam
+lexer.ml
+parser.ml
+parser.mli
+
+# Editor files
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# opam
+_opam/

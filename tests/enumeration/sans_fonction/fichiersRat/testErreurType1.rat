@@ -1,0 +1,6 @@
+enum Jour {Lundi};
+
+main
+{
+  int x = Lundi;
+}

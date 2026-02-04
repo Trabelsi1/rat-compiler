@@ -1,0 +1,7 @@
+enum Couleur {Rouge};
+enum Taille {Petit};
+
+main
+{
+  Couleur c = Petit;
+}

@@ -1,0 +1,26 @@
+enum Status
+{Actif, Inactif, EnAttente};
+
+int traduireStatus(Status s){
+  int res = 0;
+  if ((s=Actif)){
+    res = 0;
+  } else {
+    if ((s=Inactif)){
+      res = 1;
+    } else {
+      res = 2;
+    }
+  }
+  return res;
+}
+
+main
+{
+  Status s1 = Actif;
+  Status s2 = Inactif;
+  Status s3 = EnAttente;
+  print(traduireStatus(s1));
+  print(traduireStatus(s2));
+  print(traduireStatus(s3));
+}

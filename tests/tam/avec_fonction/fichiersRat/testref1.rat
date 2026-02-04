@@ -1,0 +1,11 @@
+void inc(ref int n) {
+  n = (n + 1);
+  return;
+}
+
+main
+{
+  int x = 42;
+  inc(ref x);
+  print(x);
+}

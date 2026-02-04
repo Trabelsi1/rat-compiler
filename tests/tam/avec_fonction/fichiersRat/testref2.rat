@@ -1,0 +1,15 @@
+void swapRef(ref int a, ref int b) {
+  int tmp = a;
+  a = b;
+  b = tmp;
+  return;
+}
+
+main
+{
+  int x = 10;
+  int y = 20;
+  swapRef(ref x, ref y);
+  print(x);
+  print(y);
+}

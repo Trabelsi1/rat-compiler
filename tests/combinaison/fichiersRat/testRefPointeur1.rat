@@ -1,0 +1,16 @@
+void modifierParRef(ref int x, int valeur){
+  x = valeur;
+  return;
+}
+
+main
+{
+  int a = 10;
+  int b = 20;
+  print(a);
+  print(b);
+  modifierParRef(ref a, 100);
+  print(a);
+  modifierParRef(ref b, 200);
+  print(b);
+}

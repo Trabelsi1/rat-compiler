@@ -1,0 +1,29 @@
+enum Couleur
+{Rouge, Vert, Bleu};
+
+void changerCouleur(ref Couleur c, Couleur nouvelle){
+  c = nouvelle;
+  return;
+}
+
+int traduireCouleur(Couleur c){
+  int res = 0;
+  if ((c=Rouge)){
+    res = 0;
+  } else {
+    if ((c=Vert)){
+      res = 1;
+    } else {
+      res = 2;
+    }
+  }
+  return res;
+}
+
+main
+{
+  Couleur c1 = Rouge;
+  print(traduireCouleur(c1));
+  changerCouleur(ref c1, Bleu);
+  print(traduireCouleur(c1));
+}

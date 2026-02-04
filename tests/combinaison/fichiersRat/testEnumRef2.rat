@@ -1,0 +1,41 @@
+enum Jour
+{Lundi, Mardi, Mercredi};
+
+void jourSuivant(ref Jour j){
+  if ((j=Lundi)){
+    j = Mardi;
+  } else {
+    if ((j=Mardi)){
+      j = Mercredi;
+    } else {
+      j = Lundi;
+    }
+  }
+  return;
+}
+
+int traduireJour(Jour j){
+  int res = 0;
+  if ((j=Lundi)){
+    res = 0;
+  } else {
+    if ((j=Mardi)){
+      res = 1;
+    } else {
+      res = 2;
+    }
+  }
+  return res;
+}
+
+main
+{
+  Jour j = Lundi;
+  print(traduireJour(j));
+  jourSuivant(ref j);
+  print(traduireJour(j));
+  jourSuivant(ref j);
+  print(traduireJour(j));
+  jourSuivant(ref j);
+  print(traduireJour(j));
+}

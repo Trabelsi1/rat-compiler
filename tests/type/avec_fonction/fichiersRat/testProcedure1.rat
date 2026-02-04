@@ -1,0 +1,8 @@
+void proc1() {
+  print(42);
+  return;
+}
+
+main {
+  proc1();
+}
