@@ -340,14 +340,6 @@ The compiler provides detailed error messages for:
 
 This project is developed for educational purposes as part of a compiler construction course (TDL - Théorie des Langages).
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
 ---
 
 **Built with ❤️ using OCaml, Menhir, and Dune**
